@@ -1,0 +1,129 @@
+$date
+	Tue Dec 22 20:00:51 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_alu_8bit $end
+$var wire 1 ! zero $end
+$var wire 8 " result [7:0] $end
+$var wire 1 # carry_out $end
+$var reg 8 $ A [7:0] $end
+$var reg 8 % B [7:0] $end
+$var reg 3 & alu_sel [2:0] $end
+$var integer 32 ' errors [31:0] $end
+$scope module uut $end
+$var wire 8 ( A [7:0] $end
+$var wire 8 ) B [7:0] $end
+$var wire 3 * alu_sel [2:0] $end
+$var wire 1 ! zero $end
+$var reg 1 # carry_out $end
+$var reg 8 + result [7:0] $end
+$var reg 9 , temp [8:0] $end
+$upscope $end
+$scope task check $end
+$var reg 1 - expected_carry $end
+$var reg 8 . expected_result [7:0] $end
+$var reg 1 / expected_zero $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0/
+b100000 .
+1-
+b100100000 ,
+b100000 +
+b0 *
+b110000 )
+b11110000 (
+b0 '
+b0 &
+b110000 %
+b11110000 $
+1#
+b100000 "
+0!
+$end
+#10000
+b111111001 ,
+1#
+0!
+b11111001 "
+b11111001 +
+b11111001 .
+b1 &
+b1 *
+b1010 %
+b1010 )
+b11 $
+b11 (
+#20000
+b0 ,
+0#
+1!
+b0 "
+b0 +
+1/
+0-
+b0 .
+b10 &
+b10 *
+b1111 %
+b1111 )
+b11110000 $
+b11110000 (
+#30000
+0!
+b11111111 "
+b11111111 +
+0/
+b11111111 .
+b11 &
+b11 *
+#40000
+0!
+b1010101 "
+b1010101 +
+b1010101 .
+b100 &
+b100 *
+b11111111 %
+b11111111 )
+b10101010 $
+b10101010 (
+#50000
+0!
+b1010101 "
+b1010101 +
+b101 &
+b101 *
+b0 %
+b0 )
+#60000
+1#
+0!
+b10 "
+b10 +
+1-
+b10 .
+b110 &
+b110 *
+b10000001 $
+b10000001 (
+#70000
+1#
+0!
+b1000000 "
+b1000000 +
+b1000000 .
+b111 &
+b111 *
+#80000

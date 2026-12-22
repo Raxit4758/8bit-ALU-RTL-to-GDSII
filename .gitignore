@@ -1,0 +1,13 @@
+# OpenLane intermediate files
+runs/
+
+# Python environment
+.venv312/
+__pycache__/
+
+# Simulation executable
+results/alu_test
+
+# Temporary files
+*.log
+*.tmp

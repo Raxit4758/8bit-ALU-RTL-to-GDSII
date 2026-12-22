@@ -1,0 +1,11 @@
+{
+    "DESIGN_NAME": "alu_8bit",
+    "VERILOG_FILES": [
+        "dir::src/alu_8bit.v"
+    ],
+    "PDK": "sky130A",
+    "STD_CELL_LIBRARY": "sky130_fd_sc_hd",
+    "CLOCK_PORT": null,
+    "CLOCK_PERIOD": 10.0,
+    "FP_CORE_UTIL": 30
+}
